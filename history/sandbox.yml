@@ -1,7 +1,7 @@
 url: $URL_WELLAWAY_SANDBOX
-status: up
-code: 200
-responseTime: 927
-lastUpdated: 2026-11-29T23:07:19.480Z
+status: down
+code: 502
+responseTime: 754
+lastUpdated: 2026-11-30T08:41:40.126Z
 startTime: 2025-12-22T09:14:51.029Z
 generator: Upptime <https://github.com/upptime/upptime>
